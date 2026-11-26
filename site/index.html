@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Archives — Playtest</title>
+  <!-- Soft launch: keeps the site out of search results. Delete this line at the public launch. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Look up X-Wing pilots, upgrades and rules, with official rulings, FAQ answers and errata from the XWA rules documents.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d1424'/%3E%3Cpath d='M8 24V8h3v16zm6.5 0V8h3v16zM21 24V8h3v16z' fill='%23e0a85a'/%3E%3C/svg%3E">
+  <script>
+    // apply saved theme before paint
+    try { var t = localStorage.getItem('archives-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+    // Staging and playtest copies: never let search engines list them
+    if (/^(staging|playtest)\./.test(location.hostname)) {
+      var m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex, nofollow';
+      document.head.appendChild(m);
+    }
+  </script>
+</head>
+<body class="pt-locked">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="The Archives home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="brand-text">The Archives</span>
+      </a>
+      <form class="topsearch" id="topsearch" role="search">
+        <input type="search" id="topsearch-input" placeholder="Search cards, rules, rulings…" aria-label="Search the Archives" autocomplete="off">
+      </form>
+      <nav class="nav" aria-label="Main">
+        <a href="#/cards">Cards</a>
+        <a href="#/rules">Rules</a>
+        <a href="#/faq">FAQ</a>
+        <a href="#/compendium">Compendium</a>
+        <a href="#/errata">Errata</a>
+        <a href="#/about">About</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">◐</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="footer">
+    <p id="footer-sources"></p>
+    <p class="muted">The Archives is an unofficial, fan-made reference. Rules text is reproduced from the X-Wing Alliance (XWA) rules documents.
+      Star Wars: X-Wing is © &amp; ™ Lucasfilm Ltd. Not affiliated with Lucasfilm, Disney, or Atomic Mass Games.
+      When in doubt, the official documents and your event's judge have the final word.</p>
+  </footer>
+  <script src="js/icons.js"></script>
+  <style>
+    body.pt-locked .topbar nav, body.pt-locked .topsearch, body.pt-locked .footer { visibility: hidden; }
+    #pt-lock { max-width: 420px; margin: 12vh auto; padding: 28px 24px; border: 1px solid var(--line, #2a3550);
+      border-radius: 12px; background: var(--panel, #131c30); }
+    #pt-lock h1 { margin: 0 0 6px; font-size: 1.4rem; }
+    #pt-lock p { margin: 0 0 16px; }
+    #pt-lock input[type=password] { width: 100%; box-sizing: border-box; padding: 10px 12px; font: inherit;
+      border-radius: 8px; border: 1px solid var(--line, #2a3550); background: var(--bg, #0d1424); color: inherit; }
+    #pt-lock label.remember { display: flex; gap: 8px; align-items: center; margin: 12px 0 16px; font-size: .95rem; }
+    #pt-lock button { padding: 10px 18px; font: inherit; font-weight: 600; border: 0; border-radius: 8px;
+      background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+    #pt-lock-msg { min-height: 1.4em; margin-top: 12px; }
+  </style>
+  <section id="pt-lock" hidden>
+    <h1>The Archives — Playtest</h1>
+    <p class="muted">This site is for the XWA playtest team. Enter the playtest password to continue.</p>
+    <form id="pt-lock-form">
+      <label for="pt-lock-password" class="muted">Password</label>
+      <input type="password" id="pt-lock-password" autocomplete="current-password" required>
+      <label class="remember"><input type="checkbox" id="pt-lock-remember"> Remember on this device</label>
+      <button type="submit">Unlock</button>
+      <p id="pt-lock-msg" class="muted" role="status"></p>
+    </form>
+  </section>
+  <script src="data/archives.locked.js"></script>
+  <script src="js/unlock.js"></script>
+</body>
+</html>
