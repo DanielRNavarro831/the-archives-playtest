@@ -254,7 +254,7 @@ CONTENTS
 §4  ERRATA AND CONFLICTS
 ========================================================================
 [Rules Reference v1.4.6, p. 2 — Glossary]
-4.1  If there is a conflict when resolving a game effect between different translations and/or printings of cards, the most recent English printing takes precedent. The most recent card text can be found in the Errata available at www.atomicmassgames.com/xwing-documents.
+4.1  If there is a conflict when resolving a game effect between different translations and/or printings of cards, the most recent English printing takes precedent. The most recent card text can be found in the Errata available at https://www.xwing.life/rules.
 4.2  The glossary lists all gameplay terms and phases in detail.
 
 ========================================================================
@@ -745,6 +745,12 @@ CONTENTS
 17.19  RULING [Rules Reference v1.4.6, p. 40, FAQ › Specific Card Questions]  Cards: Notched Stabilizers
       Q: Does the Mining Guild TIE's Notched Stabilizers ship ability allow it to barrel roll through or onto asteroids?
       A: Yes.
+
+17.20  RULING [XWA Rules Forum, answered by Hansi (XWA Rules Team), Nov 24, 2026, 7:17 AM — https://www.xwing.life/forum/rules-questions/110]  Cards: Hype Fazon
+      Q: It is not clear to me by the way the ability is worded. Can he fail a boost or barrel roll and still spend his charge? Or does failing an action count as not performing an action?
+      A: Second point under Fail in the RRG clearly explain it:
+         "An effect that fails does not trigger any effects that would occur after a ship resolves that effect."
+         If Hype fails the boost or barrel roll, he cannot spend his s charge.
 
 ========================================================================
 §18  BEARING
@@ -1576,7 +1582,7 @@ CONTENTS
 [Rules Reference v1.4.6, p. 13 — Glossary]
 68.1  Various game modes limit which ship and upgrade cards are available for squad building.
 68.2  • Some game modes have a Ban List and a Restricted List.
-68.3  • The two most common game modes are Standard and Extended. The points documents found at www.atomicmassgames.com/xwing-documents detail which ships and upgrades are available during squad buildilng in each of these game modes.
+68.3  • The two most common game modes are Standard and Epic. The points documents found at https://www.xwing.life/points detail which ships and upgrades are available during squad building in each of these game modes.
 
 ========================================================================
 §69  GUIDES
@@ -2362,7 +2368,7 @@ CONTENTS
 120.6  c. If there is still a tie, the first player is the player with the most [Hit] results.
 120.7  d. If there is still a tie, players reroll the dice and follow the above rules until the tie is broken.
 120.8  • This roll cannot be modified by game effects.
-120.9  3. Establish Play Area: Establish a 3’ x 3’ (91 cm x 91 cm) play area on a flat surface or use a game mat, such as the Fantasy Flight Games Starfield Game Mat. Then players pick opposite edges of the play area to be their player edges.
+120.9  3. Establish Play Area: Establish a 3’ x 3’ (91 cm x 91 cm) play area on a flat surface or use a 3 ft x 3 ft game mat. Then players pick opposite edges of the play area to be their player edges.
 120.10  4. Place Obstacles: In player order, players take turns choosing an obstacle and placing it into the play area until all six obstacles have been placed. Obstacles must be placed beyond range 1 of each other and beyond range 2 of each edge of the play area.
 120.11  5. Place Forces: Players place their ships into the play area in initiative order from lowest to highest initiative, using player order as a tiebreaker. Ships must be placed within range 1 of their player edge. When a ship with a turret arc indicator is placed, the player rotates the arc to select a standard arc. Each ship with a turret arc indicator may rotate its indicator when the ship is placed.
 120.12  6. Prepare Other Components: Shuffle the damage deck and place it facedown outside the play area. If the players have more than one damage deck, each player uses their own deck. Then the supply of range rulers, templates, dice, and tokens is created near the play area.
@@ -2785,7 +2791,7 @@ CONTENTS
 §157  VICTORY COUNTERS
 ========================================================================
 [Rules Reference v1.4.6, p. 23 — Glossary]
-157.1  Some scenarios have victory counters that are used as markers in the playea, used to track progress, or scored for completing goals during play.
+157.1  Some scenarios have victory counters that are used as markers in the play area, used to track progress, or scored for completing goals during play.
 157.2  [FIGURE — see the site or the PDF, p. 23]
 
 ========================================================================
@@ -2921,6 +2927,7 @@ CONTENTS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 172.1  Types: Obstacle These are three examples of asteroids.
+172.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §173  DEBRIS CLOUDS
@@ -2934,24 +2941,28 @@ CONTENTS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 174.1  Types: Obstacle, Placed
+174.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §175  CARGO DRIFT
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 175.1  Types: Obstacle, Placed Cargo drift is an asteroid.
+175.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §176  GAS CLOUDS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 176.1  Types: Obstacle These are three examples of gas clouds.
+176.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §177  SPARE PARTS
 ========================================================================
 [Rules Reference v1.4.6, p. 27 — Appendix: Examples]
 177.1  Types: Obstacle, Placed When this object is dropped, fit the tab between the ship’s rear guides.
+177.2  [FIGURE — see the site or the PDF, p. 27]
 
 ========================================================================
 §178  BUZZ DROID SWARM
@@ -2964,7 +2975,6 @@ CONTENTS
 178.5  The swarm cannot be aligned to a set of the ship’s guides if doing so would cause it to overlap an object. If the swarm cannot be placed at a chosen set of guides, its controlling player must align it to the other set of the ship’s guides.
 178.6  [FIGURE — see the site or the PDF, p. 28]
 178.7  If it cannot be aligned to the other set, the swarm and the enemy ship that overlapped or moved through it each suffer 1 [Hit] damage.
-178.8  [FIGURE — see the site or the PDF, p. 28]
 
 ========================================================================
 §179  SENSOR BUOY
@@ -2972,6 +2982,7 @@ CONTENTS
 [Rules Reference v1.4.6, p. 28 — Appendix: Examples]
 179.1  [FIGURE — see the site or the PDF, p. 28]
 179.2  Types: Device, Remote Sensor buoys are remotes that come in pairs (one red, and one blue, each with its own remote card), and are placed by the Sensor Buoy Suite upgrade card. Beyond being remotes and interacting with that card, they have no additional rules.
+179.3  [FIGURE — see the site or the PDF, p. 28]
 
 ========================================================================
 §180  DARK EYE PROBE DROID
@@ -3051,25 +3062,25 @@ CONTENTS
 §190  SQUAD POINTS
 ========================================================================
 [Rules Reference v1.4.6, p. 43 — Squad Building Appendix]
-190.1  Each ship card has a squad point cost associated with it. This value is used during squad building to build lists that are legal for different game modes. A list of all ship card squad point costs is available at www.atomicmassgames. com/xwing-documents.
+190.1  Each ship card has a squad point cost associated with it. This value is used during squad building to build lists that are legal for different game modes. A list of all ship card squad point costs is available at https://www.xwing.life/points.
 
 ========================================================================
 §191  LOADOUT VALUE
 ========================================================================
 [Rules Reference v1.4.6, p. 43 — Squad Building Appendix]
-191.1  Each ship has a loadout value that determines how many upgrade cards it can equip. This value is used during squad building to build lists that are legal for different game modes. A ship cannot equip more upgrades than its loadout value. A list of all ships’ loadout values is available at www.atomicmassgames. com/xwing-documents.
+191.1  Each ship has a loadout value that determines how many upgrade cards it can equip. This value is used during squad building to build lists that are legal for different game modes. A ship cannot equip more upgrades than its loadout value. A list of all ships’ loadout values is available at https://www.xwing.life/points.
 
 ========================================================================
 §192  BUILDER KEYWORDS
 ========================================================================
 [Rules Reference v1.4.6, p. 43 — Squad Building Appendix]
-192.1  Some ships have builder keywords. These keywords are required to equip certain upgrades. A list of all ships’ builder keywords is available at www. atomicmassgames.com/xwing-documents.
+192.1  Some ships have builder keywords. These keywords are required to equip certain upgrades. A list of all ships’ builder keywords is available at https://www.xwing.life/points.
 
 ========================================================================
 §193  UPGRADES
 ========================================================================
 [Rules Reference v1.4.6, p. 43 — Squad Building Appendix]
-193.1  • Each ship has an upgrade bar, which is a list of upgrade icons that limit the types of upgrades the ship can equip. A list of all ships’ upgrade bars is available at www.atomicmassgames.com/xwing-documents.
+193.1  • Each ship has an upgrade bar, which is a list of upgrade icons that limit the types of upgrades the ship can equip. A list of all ships’ upgrade bars is available at https://www.xwing.life/points.
 193.2  • Each upgrade card has a cost. The combined cost of all upgrades equipped on a ship cannot exceed that ship’s loadout value.
 193.3  • A ship cannot equip more than one copy of an upgrade card with the same name.
 193.4  • Some upgrade cards have restrictions listed in their restriction field. These restrictions can refer to faction, ship size, ship types, and builder keywords. Only ships that match the restrictions of an upgrade can equip it.
@@ -3078,7 +3089,7 @@ CONTENTS
 §194  LOADOUT POINTS
 ========================================================================
 [Rules Reference v1.4.6, p. 43 — Squad Building Appendix]
-194.1  Each upgrade card has a loadout point cost associated with it. This value is used during squad building to build lists that are legal for different game modes. A list of all upgrade card loadout point costs is available at www. atomicmassgames.com/xwing-documents.
+194.1  Each upgrade card has a loadout point cost associated with it. This value is used during squad building to build lists that are legal for different game modes. A list of all upgrade card loadout point costs is available at https://www.xwing.life/points.
 
 ========================================================================
 §195  OBSTACLES
@@ -3090,7 +3101,7 @@ CONTENTS
 §196  APPENDIX: ENVIRONMENT CARDS
 ========================================================================
 [Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
-196.1  enviRonment caRds are cards containing special rules that simulate environmental conditions of the battlefield, such as ion clouds, unexploded munitions, or meteor showers. Each card offer players a way to quickly add a new combination of obstacles and special rules to their games.
+196.1  Environment cards are cards containing special rules that simulate environmental conditions of the battlefield, such as ion clouds, unexploded munitions, or meteor showers. Each card offer players a way to quickly add a new combination of obstacles and special rules to their games.
 196.2  Environment cards are meant for casual play, and are an excellent option to add a twist to home games, local events, and even Epic Battles scenarios.
 
 ========================================================================
@@ -3118,9 +3129,8 @@ CONTENTS
 ========================================================================
 [Rules Reference v1.4.6, p. 49 — Appendix: Environment Cards]
 200.1  [FIGURE — see the site or the PDF, p. 49]
-200.2  Some scenarios have victoRy coUnteRs that are used as markers in the play area, used to track progress, or scored for completing goals during play. These are represented in text with the [Objective][Objective] icon.
+200.2  Some scenarios have victory counters that are used as markers in the play area, used to track progress, or scored for completing goals during play. These are represented in text with the [Victory Counter] icon.
 200.3  Environment cards use victory counters only as markers, and not for scoring. Each environment card that uses victory counters explains their use in that scenario.
-200.4  © & Lucasfilm Ltd. No part of this product may be used without specific written permission. Atomic Mass Games and logo are TM of Atomic Mass Games. Atomic
 
 ========================================================================
 §201  WHERE TO FIND ENVIRONMENT CARDS

@@ -125,7 +125,7 @@
     reversebankleft: ["↙", "maneuver", "reverse left bank"], reversebankright: ["↘", "maneuver", "reverse right bank"],
     hit: ["Hit", "die-hit"], crit: ["Crit", "die-crit"],
     energy: ["Energy", "stat"], charge: ["Charge", "stat"], force: ["Force", "stat"], shield: ["Shield", "stat"],
-    threat: ["Threat", "stat"], objective: ["Objective", "stat"], objectivemarker: ["Objective", "stat"],
+    threat: ["Threat", "stat"], objective: ["Victory Counter", "stat"], objectivemarker: ["Objective", "stat"],
     fullfrontarc: ["Full Front Arc", "arc"], fullreararc: ["Full Rear Arc", "arc"], bullseyearc: ["Bullseye Arc", "arc"],
     reararc: ["Rear Arc", "arc"], frontarc: ["Front Arc", "arc"], doubleturretarc: ["Double Turret Arc", "arc"],
     singleturretarc: ["Turret Arc", "arc"], leftarc: ["Left Arc", "arc"], rightarc: ["Right Arc", "arc"],
@@ -179,6 +179,7 @@
     let html = esc(text);
     html = html.replace(/\{([a-z-]+)\}/g, (m, k) => iconHtml(k));
     html = html.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+    html = html.replace(/https:\/\/www\.xwing\.life(?:\/[\w-]+)*/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u.slice(8)}</a>`);
     // link the first mention of each related card (by its name, or else an alias such as a misnamed FAQ mention)
     (opts.cards || []).forEach((id) => {
       const c = CARDS[id];
@@ -609,7 +610,7 @@
     return html;
   }
 
-  const KEYWORD_NOTE = `<p class="related-note">Keywords here match how cards are tagged in <a href="https://yasb.app" target="_blank" rel="noopener">YASB</a>, so some cards may be missing one.${
+  const KEYWORD_NOTE = `<p class="related-note">Pilot keywords match the <a href="https://www.xwing.life/points" target="_blank" rel="noopener">XWA points document</a>. Ship names listed there as keywords, such as TIE or X-wing, aren't shown here.${
     RULES["squad-builder-keywords"] ? ` The rules cover them under <a href="#/rule/squad-builder-keywords">Builder Keywords</a>.` : ""}</p>`;
   const countOf = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
 
